@@ -76,11 +76,10 @@ const TherapyToolContent: React.FC<TherapyToolContentProps> = ({
                 >
                   <Link
                     href={`/treatments/${tool.nameId}`}
-                    className={`flex flex-col text-gray-500 whitespace-break-spaces items-center w-fit py-2.5 text-sm font-bold  text-center md:text-start sm:text-center rounded-lg ${
-                      isActive
+                    className={`flex flex-col text-gray-500 whitespace-break-spaces items-center w-fit py-2.5 text-sm font-bold  text-center md:text-start sm:text-center rounded-lg ${isActive
                         ? '!text-blue-500 cursor-default'
                         : 'hover:bg-primary-800 hover:underline'
-                    }`}
+                      }`}
                   >
                     {tool.linkTitle}
                   </Link>
@@ -106,7 +105,7 @@ const TherapyToolContent: React.FC<TherapyToolContentProps> = ({
       <div className="flex flex-col w-full space-y-20">
         <div className="flex place-self-center md:place-self-start">
           <NavigationButton
-            text="ΠΙΣΩ ΣΤΙΣ ΥΠΗΡΕΣΙΕΣ - ΘΕΡΑΠΕΙΕΣ"
+            text="ΠΙΣΩ ΣΤΙΣ ΥΠΗΡΕΣΙΕΣ - ΜΕΘΟΔΟΙ"
             link="/treatments"
           />
         </div>
