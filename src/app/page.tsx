@@ -77,7 +77,7 @@ export default function Home() {
         <div className="mx-auto flex max-w-4xl flex-col items-center text-center">
           <h1
             id="home-intro-title"
-            className="text-balance text-3xl font-semibold tracking-tight text-slate-800 sm:text-4xl lg:text-5xl"
+            className="text-balance text-2xl font-semibold tracking-tight text-slate-800 md:text-3xl"
           >
             Coaching Ψυχολογίας
           </h1>
@@ -160,7 +160,7 @@ export default function Home() {
           </p>
 
           <h2 className="text-3xl font-semibold tracking-tight text-slate-800 md:text-4xl">
-            Υπηρεσίες - Θεραπείες
+            Υπηρεσίες - Μέθοδοι
           </h2>
 
           <h3 className="mx-auto mb-10 max-w-3xl text-pretty text-lg leading-8 text-slate-700">

@@ -38,7 +38,7 @@ const Treatments = () => {
         <div className="flex flex-row items-center justify-center space-x-5">
           <Divider className="border-gray-400 border" />
           <h1 className="text-center py-10 text-nowrap tracking-wider">
-            ΥΠΗΡΕΣΙΕΣ - ΘΕΡΑΠΕΙΕΣ
+            ΥΠΗΡΕΣΙΕΣ - ΜΕΘΟΔΟΙ
           </h1>
           <Divider className="border-gray-400 border" />
         </div>
