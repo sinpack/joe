@@ -70,21 +70,40 @@ export default function Home() {
     <main className="flex min-h-screen w-full flex-col items-center bg-[#F7FAFD] text-slate-700">
       <HeroSection />
 
-      <section className="w-full bg-[#F7FAFD] px-4 pb-32 pt-20">
-        <div className="mx-auto flex max-w-4xl flex-col justify-center text-center">
-          <div className="flex place-self-center pb-20">
-            <NavigationButton text="ΚΛΕΙΣΤΕ ΡΑΝΤΕΒΟΥ" link="/contact" />
+      <section
+        aria-labelledby="home-intro-title"
+        className="w-full bg-[#F7FAFD] px-4 py-16 sm:px-6 md:py-20"
+      >
+        <div className="mx-auto flex max-w-4xl flex-col items-center text-center">
+          <h1
+            id="home-intro-title"
+            className="text-balance text-3xl font-semibold tracking-tight text-slate-800 sm:text-4xl lg:text-5xl"
+          >
+            Coaching Ψυχολογίας
+          </h1>
+
+          {/* <p className="mt-4 text-balance text-lg font-medium text-slate-700 md:text-xl">
+            Online συνεδρίες και δια ζώσης στην Πάτρα
+          </p> */}
+
+          <p className="mt-6 max-w-2xl text-pretty text-base leading-7 text-slate-700 md:text-lg md:leading-8">
+            Μια εξατομικευμένη προσέγγιση για τη διαχείριση του άγχους, τις δυσκολίες
+            στις σχέσεις, την ενίσχυση της αυτοεκτίμησης και την προσωπική εξέλιξη.
+          </p>
+
+          <div className="mt-8">
+            <p className="text-xl font-semibold text-slate-800">
+              Γεώργιος Αντωνόπουλος
+            </p>
+
+            <p className="mt-1 text-balance text-base leading-6 text-slate-700">
+              Πιστοποιημένος Ολιστικός – Συνθετικός Coach Ψυχολογίας
+            </p>
           </div>
 
-          <h2 className="text-balance text-xl leading-9 text-slate-700 md:text-2xl">
-            Ονομάζομαι Γεώργιος Αντωνόπουλος και είμαι πιστοποιημένος Ολιστικός
-            - Συνθετικός Coach Ψυχολογίας, διαθέτοντας πλούσιο υπόβαθρο στις Τέχνες και τις
-            Επιστήμες.
-            <br className="lg:hidden" />
-            <a href="/about" className="ml-2.5 text-base font-semibold text-blue-600">
-              Διαβάστε περισσότερα
-            </a>
-          </h2>
+          <div className="mt-8 flex justify-center">
+            <NavigationButton text="ΚΛΕΙΣΤΕ ΡΑΝΤΕΒΟΥ" link="/contact" />
+          </div>
         </div>
       </section>
 
@@ -104,11 +123,11 @@ export default function Home() {
 
         <div className="container relative z-10 mx-auto flex h-full flex-col items-center justify-between text-center">
           <div className="flex flex-col space-y-5 px-2.5 md:px-40 lg:mt-10 lg:px-60">
-            <h1 className="mt-5 font-bold tracking-normal text-slate-700">
+            <h2 className="mt-5 text-2xl font-bold tracking-normal text-slate-700 md:text-3xl">
               Holistic - Integrative Coaching Psychology
-            </h1>
+            </h2>
 
-            <h3 className="mb-10 text-balance font-semibold text-slate-700">
+            <p className="mb-10 text-balance font-semibold text-slate-700">
               Το holistic - integrative coaching psychology εστιάζει στην ισορροπία μεταξύ
               σώματος, νου, συναισθήματος και πνεύματος, προσφέροντας μια
               σφαιρική προσέγγιση για την αντιμετώπιση των προκλήσεων και την
@@ -120,7 +139,7 @@ export default function Home() {
               >
                 Διαβάστε περισσότερα
               </a>
-            </h3>
+            </p>
           </div>
         </div>
       </section>
