@@ -48,7 +48,7 @@ export default function Contact() {
 
         <div className="mt-8 w-full max-w-xl rounded-2xl border border-sky-200 bg-white/70 p-4 sm:p-8">
           <h2 className="mb-6 text-balance text-center text-lg font-semibold leading-7 text-slate-800 sm:text-xl">
-            Για ατομικές συνεδρίες ή περαιτέρω πληροφορίες
+            Για ατομικές συνεδρίες ή περαιτέρω πληροφορίες:
           </h2>
 
           <ul className="space-y-3">
