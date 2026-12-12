@@ -43,7 +43,7 @@ const therapyTools: therapyTool[] = [
     nameId: 'transpersonal-coaching',
     image: transpersonalCoaching,
     descriptions: [
-      'Θεραπευτική μέθοδος coaching που επικεντρώνεται στην ανάπτυξη της αυτογνωσίας και της αντιμετώπισης προβλημάτων.',
+      'Mέθοδος coaching που επικεντρώνεται στην ανάπτυξη της αυτογνωσίας και της αντιμετώπισης προβλημάτων.',
     ],
     color: '#A8C3A7',
   },

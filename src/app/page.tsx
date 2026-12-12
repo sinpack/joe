@@ -88,7 +88,7 @@ export default function Home() {
 
           <p className="mt-6 max-w-2xl text-pretty text-base leading-7 text-slate-700 md:text-lg md:leading-8">
             Μια εξατομικευμένη προσέγγιση για τη διαχείριση του άγχους, τις δυσκολίες
-            στις σχέσεις, την ενίσχυση της αυτοεκτίμησης και την προσωπική εξέλιξη.
+            στις σχέσεις, την αντιμετώπιση προβλημάτων και την προσωπική εξέλιξη.
           </p>
 
           <div className="mt-8">
